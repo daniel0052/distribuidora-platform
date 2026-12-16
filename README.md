@@ -26,6 +26,7 @@ php -v
 *(Os comandos de execução da demo serão adicionados conforme as tasks da Sprint 1 forem entregues.)*
 
 ## Documentação
+- [Briefing do Cliente (Contexto de Negócio)](docs/business-brief.md)
 - [Especificação da Sprint 1](docs/spec.md)
 - [Fluxo de trabalho e Git](docs/workflow.md)
 - [Issues no GitHub](https://github.com/daniel0052/distribuidora-platform/issues)
