@@ -1,4 +1,4 @@
-# Distribuidora API (`J1`)
+# Distribuidora Platform (`J1`)
 
 Sistema de controle de **estoque e pedidos de uma distribuidora**, construído de forma incremental como projeto único de portfólio (evoluindo do núcleo em PHP puro até Laravel, API REST, MySQL, testes, autenticação, Docker e deploy).
 
@@ -28,4 +28,4 @@ php -v
 ## Documentação
 - [Especificação da Sprint 1](docs/spec.md)
 - [Fluxo de trabalho e Git](docs/workflow.md)
-- [Issues no GitHub](https://github.com/daniel0052/distribuidora-api/issues)
+- [Issues no GitHub](https://github.com/daniel0052/distribuidora-platform/issues)
