@@ -1,0 +1,15 @@
+# Dependências e caches
+vendor/
+.phpunit.result.cache
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
